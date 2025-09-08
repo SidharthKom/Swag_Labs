@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T11:20:05 IST" name="Suite" finished-at="2025-09-08T11:22:15 IST" duration-ms="130000">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T11:20:05 IST" name="Test1" finished-at="2025-09-08T11:22:15 IST" duration-ms="130000">
+      <class name="com.swaglabs.test.EndToEndTest">
+        <test-method is-config="true" signature="setupreport()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:20:05 IST" name="setupreport" finished-at="2025-09-08T11:20:05 IST" duration-ms="519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupreport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:20:07 IST" name="setup" finished-at="2025-09-08T11:20:39 IST" duration-ms="31513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:20:39 IST" name="init" finished-at="2025-09-08T11:20:39 IST" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="TC_0046_E2E_singleproduct(java.lang.String,java.lang.String)[pri:1, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:20:39 IST" name="TC_0046_E2E_singleproduct" data-provider="logindata" finished-at="2025-09-08T11:20:45 IST" duration-ms="6750" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_0046_E2E_singleproduct -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:20:45 IST" name="teardown" finished-at="2025-09-08T11:20:49 IST" duration-ms="3169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:20:49 IST" name="setup" finished-at="2025-09-08T11:20:53 IST" duration-ms="4328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:20:53 IST" name="init" finished-at="2025-09-08T11:20:53 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="TC_0047_E2E_multipleproduct(java.lang.String,java.lang.String)[pri:2, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:20:53 IST" name="TC_0047_E2E_multipleproduct" data-provider="logindata" finished-at="2025-09-08T11:21:00 IST" duration-ms="6651" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_0047_E2E_multipleproduct -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:00 IST" name="teardown" finished-at="2025-09-08T11:21:03 IST" duration-ms="2908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:03 IST" name="setup" finished-at="2025-09-08T11:21:07 IST" duration-ms="4495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:07 IST" name="init" finished-at="2025-09-08T11:21:07 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="TC_0048_E2E_sortcheck(java.lang.String,java.lang.String)[pri:3, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:07 IST" name="TC_0048_E2E_sortcheck" data-provider="logindata" finished-at="2025-09-08T11:21:15 IST" duration-ms="7507" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_0048_E2E_sortcheck -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:15 IST" name="teardown" finished-at="2025-09-08T11:21:16 IST" duration-ms="976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:16 IST" name="setup" finished-at="2025-09-08T11:21:19 IST" duration-ms="3143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:19 IST" name="init" finished-at="2025-09-08T11:21:19 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="TC_0049_E2E_cartpersists(java.lang.String,java.lang.String)[pri:4, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:19 IST" name="TC_0049_E2E_cartpersists" data-provider="logindata" finished-at="2025-09-08T11:21:29 IST" duration-ms="9601" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_0049_E2E_cartpersists -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:29 IST" name="teardown" finished-at="2025-09-08T11:21:29 IST" duration-ms="622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:29 IST" name="setup" finished-at="2025-09-08T11:21:33 IST" duration-ms="3501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:33 IST" name="init" finished-at="2025-09-08T11:21:33 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="TC_0050_E2E_resetappstate(java.lang.String,java.lang.String)[pri:5, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:21:33 IST" name="TC_0050_E2E_resetappstate" data-provider="logindata" finished-at="2025-09-08T11:22:14 IST" duration-ms="40878" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_0050_E2E_resetappstate -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:22:14 IST" name="teardown" finished-at="2025-09-08T11:22:15 IST" duration-ms="1216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="flushreport()[pri:0, instance:com.swaglabs.test.EndToEndTest@7d8704ef]" started-at="2025-09-08T11:22:16 IST" name="flushreport" finished-at="2025-09-08T11:22:16 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushreport -->
+      </class> <!-- com.swaglabs.test.EndToEndTest -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
